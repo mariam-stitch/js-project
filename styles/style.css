@@ -1,0 +1,98 @@
+@font-face {
+    font-family: "VariableFont";
+    src: url("../fonts/PlayfairDisplay-VariableFont_wght.ttf");
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "VariableFont";
+    margin: 0;
+}
+
+nav {
+    width: 100%;
+    padding: 15px 80px;
+    background-color: rgb(59, 80, 59);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    margin: 10px 40px;
+}
+
+nav a:hover {
+    color: #ebc5a3;
+    transition-duration: 0.2s;
+    -webkit-transition-duration: 0.2s;
+    -moz-transition-duration: 0.2s;
+    -ms-transition-duration: 0.2s;
+    -o-transition-duration: 0.2s;
+}
+
+.welcome-section {
+    width: 100%;
+    background-image: url("../images/main.jpg");
+    height: 350px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+    color: wheat;
+    font-weight: bolder;
+    font-style: italic;
+    margin-top: 60px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#categories, #filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+#categories span, button {
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+    background-color: #3b503b;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: none;
+}
+
+#categories span:hover {
+    background-color: #ebc5a3;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ebc5a3;
+    color: white;
+    transition: 0.3s;
+}
+
+.active-category {
+    background-color: #ebc5a3 !important;
+}

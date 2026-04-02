@@ -1,0 +1,79 @@
+@font-face {
+    font-family: "VariableFont";
+    src: url("../fonts/PlayfairDisplay-VariableFont_wght.ttf");
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "VariableFont";
+    margin: 0;
+}
+
+nav {
+    width: 100%;
+    padding: 15px 80px;
+    background-color: rgb(59, 80, 59);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    margin: 10px 40px;
+}
+
+nav a:hover {
+    color: #ebc5a3;
+    transition-duration: 0.2s;
+    -webkit-transition-duration: 0.2s;
+    -moz-transition-duration: 0.2s;
+    -ms-transition-duration: 0.2s;
+    -o-transition-duration: 0.2s;
+}
+
+.welcome-section {
+    width: 100%;
+    background-image: url("../images/main.jpg");
+    height: 350px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+    color: wheat;
+    font-weight: bolder;
+    font-style: italic;
+    margin-top: 60px;
+}
+
+.cart-section {
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+table {
+    margin: 0 auto;
+    padding: 20px;
+    width: 80%;
+    border: 1px solid rgb(205, 205, 205);
+}
+
+th, td {
+    padding: 15px;
+    padding-right: 80px;
+    padding-left: 50px;
+}
+
+#total {
+    text-align: end;
+    margin-right: 200px;
+    margin-top: 50px;
+}
